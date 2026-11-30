@@ -58,6 +58,16 @@
           }
         ]
       }
+    },
+    "has_quartz_spear": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "quartz-tools-justfatlard:quartz_spear"
+          }
+        ]
+      }
     }
   },
   "requirements": [
@@ -66,7 +76,8 @@
       "has_quartz_axe",
       "has_quartz_shovel",
       "has_quartz_hoe",
-      "has_quartz_sword"
+      "has_quartz_sword",
+      "has_quartz_spear"
     ]
   ]
 }
