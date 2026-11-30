@@ -1,6 +1,6 @@
 # Quartz Tools
 
-A Fabric mod that adds a full set of tools (pickaxe, axe, shovel, hoe, and sword) crafted from smooth quartz blocks. Quartz tools sit between iron and diamond: cheap and early from the Nether, the easiest tools in the game to enchant well, and fragile enough that they wear out fast.
+A Fabric mod that adds a full set of tools (pickaxe, axe, shovel, hoe, sword, and spear) crafted from smooth quartz blocks. Quartz tools sit between iron and diamond: cheap and early from the Nether, the easiest tools in the game to enchant well, and fragile enough that they wear out fast.
 
 ## Screenshots
 
@@ -8,9 +8,9 @@ A Fabric mod that adds a full set of tools (pickaxe, axe, shovel, hoe, and sword
 
 ## Features
 
-- Pickaxe, axe, shovel, hoe, and sword crafted from smooth quartz blocks and sticks using standard vanilla tool crafting patterns
+- Pickaxe, axe, shovel, hoe, sword, and spear crafted from smooth quartz blocks and sticks using standard vanilla tool crafting patterns
 - Mines anything iron tools can mine (not obsidian or ancient debris: that still takes diamond)
-- Mines faster and hits harder than iron, not as fast or as hard as diamond
+- Mines faster and hits harder than iron, not as fast or as hard as diamond; the spear charges halfway between an iron spear and a diamond one
 - Triple the enchantability of diamond, the highest of any tool
 - Very low durability: the price of tools this cheap
 - Repairable with smooth quartz blocks

@@ -2,6 +2,7 @@ package justfatlard.quartz_tools;
 
 import justfatlard.pandorical.api.ItemRegistration;
 import justfatlard.pandorical.api.PandoricalApi;
+import justfatlard.pandorical.api.Spear;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
 import net.minecraft.core.Registry;
@@ -77,6 +78,13 @@ public class Main implements ModInitializer {
 		new Item.Properties().setId(keyOf("quartz_sword")).stacksTo(1)
 	);
 
+	/** Halfway between the iron spear and the diamond one, as the rest of the set sits. */
+	private static final Spear SPEAR = new Spear(1.0F, 1.0F, 0.55F, 2.75F, 10.5F, 6.625F, 5.1F, 10.625F, 4.6F);
+
+	public static final Item QUARTZ_SPEAR = new Item(
+		SPEAR.apply(new Item.Properties().setId(keyOf("quartz_spear")).stacksTo(1), QUARTZ_TOOL_MATERIAL)
+	);
+
 	@Override
 	public void onInitialize() {
 		if (PandoricalApi.isAvailable()) {
@@ -90,6 +98,10 @@ public class Main implements ModInitializer {
 					.tool(kind, QUARTZ_TOOL_MATERIAL, attackDamageFor(kind), attackSpeedFor(kind))
 					.maxStackSize(1));
 			}
+			PandoricalApi.content().registerItem(MOD_ID + ":quartz_spear", new ItemRegistration()
+				.model(MOD_ID + ":item/quartz_spear")
+				.spear(QUARTZ_TOOL_MATERIAL, SPEAR)
+				.maxStackSize(1));
 			PandoricalApi.content().registerModAssets(MOD_ID);
 		}
 
@@ -98,6 +110,7 @@ public class Main implements ModInitializer {
 		Registry.register(BuiltInRegistries.ITEM, keyOf("quartz_shovel"), QUARTZ_SHOVEL);
 		Registry.register(BuiltInRegistries.ITEM, keyOf("quartz_hoe"), QUARTZ_HOE);
 		Registry.register(BuiltInRegistries.ITEM, keyOf("quartz_sword"), QUARTZ_SWORD);
+		Registry.register(BuiltInRegistries.ITEM, keyOf("quartz_spear"), QUARTZ_SPEAR);
 
 		CreativeModeTabEvents.modifyOutputEvent(TOOLS_TAB).register(entries -> {
 			entries.accept(QUARTZ_PICKAXE);
@@ -108,6 +121,7 @@ public class Main implements ModInitializer {
 
 		CreativeModeTabEvents.modifyOutputEvent(COMBAT_TAB).register(entries -> {
 			entries.accept(QUARTZ_SWORD);
+			entries.accept(QUARTZ_SPEAR);
 		});
 
 		LOGGER.info("Loaded quartz-tools (server-side with Pandorical)");
