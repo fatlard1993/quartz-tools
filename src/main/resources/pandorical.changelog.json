@@ -3,6 +3,9 @@
     "A full set of tools crafted from smooth quartz blocks. Between iron and diamond, the easiest tools in the game to enchant, but fragile."
   ],
   "versions": {
+    "2.3.1": [
+      "A mod menu icon: a quartz pickaxe and the quartz spear crossed on dark netherrack, the rock nether quartz is mined from."
+    ],
     "2.3.0": [
       "A quartz spear, crafted like a diamond one from smooth quartz: it charges between iron and diamond, and takes a trim with Smithing Templates."
     ],
