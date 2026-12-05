@@ -27,6 +27,9 @@
 		"java": ">=25",
 		"pandorical": ">=15.41.0"
 	},
+	"breaks": {
+		"smithing-templates-justfatlard": "<=1.0.7"
+	},
 	"custom": {
 		"modmenu": {
 			"links": {
