@@ -3,6 +3,12 @@
     "A full set of tools crafted from smooth quartz blocks. Between iron and diamond, the easiest tools in the game to enchant, but fragile."
   ],
   "versions": {
+    "2.3.2": [
+      "The item definitions that draw trims on quartz tools are written without indentation, about half the bytes the server and every client keep in memory for them.",
+      "A trimmed quartz tool draws its trim from Smithing Templates' one model per tool and pattern, tinted with the material's colours, which is all that mod ships from this change on.",
+      "A Smithing Templates from before its trims were tinted (1.0.7 and older) is refused beside these tools, whose trimmed item definitions name its new models.",
+      "Builds against Fabric API 0.168.0 and Loader 0.20.1, the suite's pin."
+    ],
     "2.3.1": [
       "A mod menu icon: a quartz pickaxe and the quartz spear crossed on dark netherrack, the rock nether quartz is mined from."
     ],
