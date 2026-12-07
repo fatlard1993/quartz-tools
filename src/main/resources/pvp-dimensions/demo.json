@@ -1,5 +1,6 @@
 {
   "demo": {
+    "guide": { "name": "Toolsmith", "disguise": "minecraft:villager" },
     "name": "Quartz Tools",
     "icon": "quartz-tools-justfatlard:quartz_pickaxe",
     "about": [
