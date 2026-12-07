@@ -3,6 +3,9 @@
     "A full set of tools crafted from smooth quartz blocks. Between iron and diamond, the easiest tools in the game to enchant, but fragile."
   ],
   "versions": {
+    "2.3.3": [
+      "The demo's guide is Toolsmith as a villager, where npcd is installed."
+    ],
     "2.3.2": [
       "The item definitions that draw trims on quartz tools are written without indentation, about half the bytes the server and every client keep in memory for them.",
       "A trimmed quartz tool draws its trim from Smithing Templates' one model per tool and pattern, tinted with the material's colours, which is all that mod ships from this change on.",
