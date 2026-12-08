@@ -12,8 +12,9 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.tags.BlockTags;
 import net.minecraft.tags.TagKey;
-import net.minecraft.world.item.CreativeModeTab;
+import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
+import net.minecraft.world.item.Items;
 import net.minecraft.world.item.ToolMaterial;
 import net.minecraft.world.level.block.Block;
 import org.slf4j.Logger;
@@ -45,13 +46,6 @@ public class Main implements ModInitializer {
 	private static ResourceKey<Item> keyOf(String name) {
 		return ResourceKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(MOD_ID, name));
 	}
-
-	private static final ResourceKey<CreativeModeTab> TOOLS_TAB = ResourceKey.create(
-		Registries.CREATIVE_MODE_TAB, Identifier.fromNamespaceAndPath("minecraft", "tools_and_utilities")
-	);
-	private static final ResourceKey<CreativeModeTab> COMBAT_TAB = ResourceKey.create(
-		Registries.CREATIVE_MODE_TAB, Identifier.fromNamespaceAndPath("minecraft", "combat")
-	);
 
 	public static final Item QUARTZ_PICKAXE = new QuartzPickaxeItem(
 		QUARTZ_TOOL_MATERIAL, attackDamageFor("pickaxe"), attackSpeedFor("pickaxe"),
@@ -112,16 +106,14 @@ public class Main implements ModInitializer {
 		Registry.register(BuiltInRegistries.ITEM, keyOf("quartz_sword"), QUARTZ_SWORD);
 		Registry.register(BuiltInRegistries.ITEM, keyOf("quartz_spear"), QUARTZ_SPEAR);
 
-		CreativeModeTabEvents.modifyOutputEvent(TOOLS_TAB).register(entries -> {
-			entries.accept(QUARTZ_PICKAXE);
-			entries.accept(QUARTZ_AXE);
-			entries.accept(QUARTZ_SHOVEL);
-			entries.accept(QUARTZ_HOE);
-		});
-
-		CreativeModeTabEvents.modifyOutputEvent(COMBAT_TAB).register(entries -> {
-			entries.accept(QUARTZ_SWORD);
-			entries.accept(QUARTZ_SPEAR);
+		// Between iron and diamond, so straight after the iron tools, in vanilla's shovel,
+		// pickaxe, axe, hoe order; the axe in Combat too, where vanilla lists its axes
+		CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.TOOLS_AND_UTILITIES).register(output ->
+			output.insertAfter(Items.IRON_HOE, QUARTZ_SHOVEL, QUARTZ_PICKAXE, QUARTZ_AXE, QUARTZ_HOE));
+		CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.COMBAT).register(output -> {
+			output.insertAfter(Items.IRON_SWORD, QUARTZ_SWORD);
+			output.insertAfter(Items.IRON_SPEAR, QUARTZ_SPEAR);
+			output.insertAfter(Items.IRON_AXE, QUARTZ_AXE);
 		});
 
 		LOGGER.info("Loaded quartz-tools (server-side with Pandorical)");
