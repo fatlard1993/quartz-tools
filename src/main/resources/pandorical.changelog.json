@@ -3,6 +3,9 @@
     "A full set of tools crafted from smooth quartz blocks. Between iron and diamond, the easiest tools in the game to enchant, but fragile."
   ],
   "versions": {
+    "2.3.5": [
+      "Runs on Minecraft 26.4, and builds against Fabric API 0.169.2 and Loader 0.20.1, the suite's pin."
+    ],
     "2.3.4": [
       "The short description says where the tools sit between iron and diamond.",
       "The quartz tools sit straight after the iron ones in the Tools and Utilities and Combat tabs, not at the end of them."
