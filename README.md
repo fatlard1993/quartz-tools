@@ -1,6 +1,6 @@
 # Quartz Tools
 
-A Fabric mod that adds a full set of tools (pickaxe, axe, shovel, hoe, sword, and spear) crafted from smooth quartz blocks. Quartz tools sit between iron and diamond: cheap and early from the Nether, the easiest tools in the game to enchant well, and fragile enough that they wear out fast.
+Tools of smooth quartz: pickaxe to spear, a step past iron, the easiest in the game to enchant well, and quick to wear out.
 
 ## Screenshots
 
@@ -27,14 +27,18 @@ A Fabric mod that adds a full set of tools (pickaxe, axe, shovel, hoe, sword, an
 | Attack Damage Bonus | +2.0 | +2.5 | +3.0 |
 | Enchantability | 14 | 30 | 10 |
 
-## Pandorical
+The spear charges halfway between an iron spear and a diamond one.
+
+## For server owners
+
+### Pandorical
 
 Quartz Tools goes on the server only, and **Pandorical is required there and on every player's client**: the tools are new items, and a client without Pandorical has no entry for them.
 
-## Development
+### Development
 
 Installing is in [DEVELOPMENT.md](DEVELOPMENT.md).
 
-## License
+### License
 
 MIT, see [LICENSE](LICENSE).
