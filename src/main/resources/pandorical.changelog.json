@@ -8,7 +8,6 @@
       "Runs on Minecraft 26.4."
     ],
     "2.3.4": [
-      "The short description says where the tools sit between iron and diamond.",
       "The quartz tools sit straight after the iron ones in the Tools and Utilities and Combat tabs, not at the end of them."
     ],
     "2.3.3": [
@@ -18,9 +17,6 @@
       "The item definitions that draw trims on quartz tools are written without indentation, about half the bytes the server and every client keep in memory for them.",
       "A trimmed quartz tool draws its trim from Smithing Templates' one model per tool and pattern, tinted with the material's colours, which is all that mod ships from this change on.",
       "A Smithing Templates from before its trims were tinted (1.0.7 and older) is refused beside these tools, whose trimmed item definitions name its new models."
-    ],
-    "2.3.1": [
-      "A mod menu icon: a quartz pickaxe and the quartz spear crossed on dark netherrack, the rock nether quartz is mined from."
     ],
     "2.3.0": [
       "A quartz spear, crafted like a diamond one from smooth quartz: it charges between iron and diamond, and takes a trim with Smithing Templates."
