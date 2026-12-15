@@ -11,7 +11,7 @@
       "The quartz tools sit straight after the iron ones in the Tools and Utilities and Combat tabs, not at the end of them."
     ],
     "2.3.3": [
-      "The demo's guide is Toolsmith as a villager, where npcd is installed."
+      "Toolsmith, a villager, meets you in its demo."
     ],
     "2.3.2": [
       "The item definitions that draw trims on quartz tools are written without indentation, about half the bytes the server and every client keep in memory for them.",
@@ -22,7 +22,7 @@
       "A quartz spear, crafted like a diamond one from smooth quartz: it charges between iron and diamond, and takes a trim with Smithing Templates."
     ],
     "2.2.4": [
-      "A demo to play in PvP Dimensions' onboarding."
+      "A short demo to play, from Play demo on its page in the mod menu."
     ],
     "2.2.2": [
       "A trimmed tool shows its pattern, with Smithing Templates 1.0.2 or newer."
