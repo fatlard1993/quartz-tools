@@ -4,13 +4,11 @@
 
 Tools of smooth quartz: pickaxe to spear, a step past iron, the easiest in the game to enchant well, and quick to wear out.
 
-## Screenshots
-
 ![Pickaxe, axe, sword, shovel and hoe, framed](img.png)
 
 ## Features
 
-- Pickaxe, axe, shovel, hoe, sword, and spear crafted from smooth quartz blocks and sticks using standard vanilla tool crafting patterns
+- Pickaxe, axe, shovel, hoe, sword, and spear crafted from smooth quartz blocks and sticks in the same shapes as iron tools
 - Mines anything iron tools can mine (not obsidian or ancient debris: that still takes diamond)
 - Mines faster and hits harder than iron, not as fast or as hard as diamond; the spear charges halfway between an iron spear and a diamond one
 - Triple the enchantability of diamond, the highest of any tool
@@ -19,7 +17,7 @@ Tools of smooth quartz: pickaxe to spear, a step past iron, the easiest in the g
 - Added to the vanilla Tools and Combat creative tabs
 - Takes trims at the smithing table when [Smithing Templates](https://github.com/fatlard1993/smithing-templates) is installed, shown on the tool
 
-### Tool Stats
+### Tool stats
 
 | Stat | Iron | Quartz | Diamond |
 |------|------|--------|---------|
@@ -29,13 +27,11 @@ Tools of smooth quartz: pickaxe to spear, a step past iron, the easiest in the g
 | Attack Damage Bonus | +2.0 | +2.5 | +3.0 |
 | Enchantability | 14 | 30 | 10 |
 
-The spear charges halfway between an iron spear and a diamond one.
-
 ## For server owners
 
 ### Pandorical
 
-Quartz Tools goes on the server only, and **Pandorical is required there and on every player's client**: the tools are new items, and a client without Pandorical has no entry for them.
+Quartz Tools goes on the server only, with [Fabric API](https://modrinth.com/mod/fabric-api), and **[Pandorical](https://github.com/fatlard1993/pandorical) is required there and on every player's client**: the tools are new items, and a client without Pandorical has no entry for them.
 
 ### Development
 
