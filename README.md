@@ -1,5 +1,7 @@
 # Quartz Tools
 
+<a href="https://fatlard1993.github.io/ender-index/mod/github/fatlard1993/quartz-tools"><img src="https://fatlard1993.github.io/ender-index/badge.svg" alt="Listed on ender index" height="20"></a>
+
 Tools of smooth quartz: pickaxe to spear, a step past iron, the easiest in the game to enchant well, and quick to wear out.
 
 ## Screenshots
