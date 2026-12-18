@@ -30,6 +30,9 @@
 	"breaks": {
 		"smithing-templates-justfatlard": "<=1.0.7"
 	},
+	"suggests": {
+		"smithing-templates-justfatlard": "*"
+	},
 	"custom": {
 		"modmenu": {
 			"links": {
