@@ -4,7 +4,7 @@
 
 Tools of smooth quartz: pickaxe to spear, a step past iron, the easiest in the game to enchant well, and quick to wear out.
 
-![Pickaxe, axe, sword, shovel and hoe, framed](img.png)
+![Pickaxe, axe, sword, shovel and hoe, framed](screenshots/tools.png)
 
 ## Features
 
