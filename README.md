@@ -16,6 +16,7 @@ Tools of smooth quartz: pickaxe to spear, a step past iron, the easiest in the g
 - Repairable with smooth quartz blocks
 - Added to the vanilla Tools and Combat creative tabs
 - Takes trims at the smithing table when [Smithing Templates](https://github.com/fatlard1993/smithing-templates) is installed, shown on the tool
+- With [PvP Dimensions](https://github.com/fatlard1993/pvp-dimensions) installed, the quartz sword can be drawn as a suspect in its Guess who game
 
 ### Tool stats
 
